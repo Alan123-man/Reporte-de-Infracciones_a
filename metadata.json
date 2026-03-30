@@ -1,0 +1,5 @@
+{
+  "name": "InfraDash - Análisis de Infracciones",
+  "description": "Plataforma moderna para el análisis interactivo de infracciones de tránsito a partir de archivos Excel y CSV.",
+  "requestFramePermissions": []
+}
